@@ -1,3 +1,39 @@
+## Formalized Mathematics (Lean 4)
+
+### Public repositories with passing CI
+
+| Repository | Formalized result |
+| --- | --- |
+| [hilbert21-bolibrukh](https://github.com/nakanoh/hilbert21-bolibrukh) | Bolibrukh’s rank-four counterexample to the strong form of Hilbert’s 21st problem for Fuchsian systems |
+| [fourier-weight-1261-2000](https://github.com/nakanoh/fourier-weight-1261-2000) | In every dimension, linear threshold functions have Fourier weight of at least 1261/2000 up to degree one |
+| [weighing-matrix-196](https://github.com/nakanoh/weighing-matrix-196) | Weighing matrices for all 197 weights at order 196 and 19 weights at order 180 |
+| [bailey-stevens-decomposition](https://github.com/nakanoh/bailey-stevens-decomposition) | Existence or nonexistence of tight Hamilton cycle decompositions for all 44 pairs with 5 ≤ n ≤ 12 and 2 ≤ k ≤ n − 2 |
+| [eswarathasan-levine-wolstenholme](https://github.com/nakanoh/eswarathasan-levine-wolstenholme) | Every Wolstenholme prime divides the numerators of at least seven harmonic numbers. The bound is sharp. |
+| [rado-covering-81-647](https://github.com/nakanoh/rado-covering-81-647) | A lower bound of 81/647 for Radó’s covering problem for axis-parallel squares |
+| [newton-brachistochrone-1697](https://github.com/nakanoh/newton-brachistochrone-1697) | Global minimality of the brachistochrone and Newton’s power sum identities (1697) |
+
+### Open pull requests
+
+- [google-deepmind/formal-papers#226](https://github.com/google-deepmind/formal-papers/pull/226) — Zaharescu’s uniform quadratic bound (1995)
+- [google-deepmind/formal-papers-1600s#1](https://github.com/google-deepmind/formal-papers-1600s/pull/1) — Newton’s problems on the brachistochrone and power sums (1697)
+
+### Palomar Registry
+
+I submitted eight formalizations to the Palomar Registry. All eight are queued for review and awaiting machine verification.
+
+| Repository | Topic |
+| --- | --- |
+| [wowii-180-bipartite](https://github.com/nakanoh/wowii-180-bipartite) | Written on the Wall II, Conjecture 180 for bipartite graphs and trees |
+| [wowii-183](https://github.com/nakanoh/wowii-183) | Written on the Wall II, Conjecture 183 |
+| [wowii-177](https://github.com/nakanoh/wowii-177) | Written on the Wall II, Conjecture 177 for trees and complete graphs |
+| [green-open-problems-lean](https://github.com/nakanoh/green-open-problems-lean) | Green’s Problem 50 for downsets |
+| [kourovka-17-118-sharp-bound](https://github.com/nakanoh/kourovka-17-118-sharp-bound) | Kourovka 17.118 for finite p-groups of nilpotency class at most p |
+| [erdos-195-growth-bound](https://github.com/nakanoh/erdos-195-growth-bound) | Growth and counting bounds for Erdős Problem 195 |
+| [gtz-rank3-bound](https://github.com/nakanoh/gtz-rank3-bound) | Real GTZ bounds for ranks three through six |
+| [stinson1984-td46](https://github.com/nakanoh/stinson1984-td46) | Stinson’s 1984 proof that no pair of orthogonal Latin squares of order six exists |
+
+---
+
 ### ✏️ Available as a Docs-Only Typo-Fix Collaborator  
 Even small typo fixes can take up valuable time for maintainers—I completely understand that.  
 If your project could use some help cleaning up documentation or comments, I'd be happy to support.
