@@ -1,9 +1,31 @@
 ## Formalized Mathematics (Lean 4)
 
+- **Formal Conjectures / Mathlib (v4.36.0)**: **61** audited public repositories with passing CI (**10** submitted to Palomar, **51** ready for submission)
+- **Open pull requests**: **2** (`formal-papers`, `formal-papers-1600s`)
+- **OEIS (pure Lean 4, no Mathlib)**: **100** proofs, **17** disproofs (13 substantive, 4 small-n/boundary), and **1** standalone proof (`oeis-a351933-proof`)
+
 ### Public repositories with passing CI
+
+Below are the 16 unsubmitted repositories in the highest-difficulty tier (`wall`, $d \ge 12.2$) and 7 earlier featured repositories (the 17th `wall`-tier repository, `brauer-kb-l4-dihedral-threshold`, is listed under Palomar Registry below).
 
 | Repository | Formalized result |
 | --- | --- |
+| [busy-beaver-l5-4run-exact](https://github.com/nakanoh/busy-beaver-l5-4run-exact) | Exact formula for $S_2(n, 4)$ for all $n \ge 1$ (self-contained, explicit) |
+| [piltz-l5-explicit-bounds](https://github.com/nakanoh/piltz-l5-explicit-bounds) | Unconditional initial-interval and global logarithmic bounds (with conditional full extension) for the Piltz divisor problem |
+| [busy-beaver-l4-reversal-bounds](https://github.com/nakanoh/busy-beaver-l4-reversal-bounds) | Reversal bounds related to the Busy Beaver problem (L4) |
+| [piltz-l4-explicit-bounds](https://github.com/nakanoh/piltz-l4-explicit-bounds) | Explicit bounds for the Piltz divisor problem (L4) |
+| [eds-l5-exact-classification](https://github.com/nakanoh/eds-l5-exact-classification) | Unconditional partial exact classification (983 / 4,096 cases) |
+| [feit-thompson-l4-descent-bounds](https://github.com/nakanoh/feit-thompson-l4-descent-bounds) | Descent bounds related to the Feit–Thompson conjecture (L4) |
+| [cereceda-l5-exact-diameter](https://github.com/nakanoh/cereceda-l5-exact-diameter) | Exact diameter bounds related to Cereceda’s conjecture for $r = 1, 2, \ge 3$ and all $n \ge 5$ |
+| [nakai-l4-finite-linear-quotients](https://github.com/nakanoh/nakai-l4-finite-linear-quotients) | Partial formalization of finite linear quotient obstructions and binary dihedral exact length formulas related to the Nakai conjecture (83 theorems; Hilbert identity assumption explicit) |
+| [froberg-l5-linear-threshold](https://github.com/nakanoh/froberg-l5-linear-threshold) | Partial explicit threshold and prime-characteristic gap results related to Fröberg’s conjecture |
+| [buchi5-omega6-bound](https://github.com/nakanoh/buchi5-omega6-bound) | Büchi’s problem bounds for $\omega(b) \ge 6$ (4/21 bound, L3) |
+| [total-coloring-cycle-powers-asymptotic](https://github.com/nakanoh/total-coloring-cycle-powers-asymptotic) | Asymptotic total coloring bounds for cycle powers (all $k \ge K^*$, L3) |
+| [eternal-domination-l5-exact](https://github.com/nakanoh/eternal-domination-l5-exact) | Exact eternal domination number $e(B_{k,1} \square C_5) = 13k$ |
+| [hajos-l4-blowup-bounds](https://github.com/nakanoh/hajos-l4-blowup-bounds) | Blow-up bounds related to Hajós’s conjecture (L4) |
+| [dedekind-m10-mod-2520](https://github.com/nakanoh/dedekind-m10-mod-2520) | Congruence results for the Dedekind number $M(10) \bmod 2520$ |
+| [finite-lattice-distributive-index](https://github.com/nakanoh/finite-lattice-distributive-index) | Distributive index bounds $2^h 3^{n-h}$ for finite lattices |
+| [leinster-group-odd-orders](https://github.com/nakanoh/leinster-group-odd-orders) | Odd-order constraints for Leinster groups (9-digit range) |
 | [hilbert21-bolibrukh](https://github.com/nakanoh/hilbert21-bolibrukh) | Bolibrukh’s rank-four counterexample to the strong form of Hilbert’s 21st problem for Fuchsian systems |
 | [fourier-weight-1261-2000](https://github.com/nakanoh/fourier-weight-1261-2000) | In every dimension, linear threshold functions have Fourier weight of at least 1261/2000 up to degree one |
 | [weighing-matrix-196](https://github.com/nakanoh/weighing-matrix-196) | Weighing matrices for all 197 weights at order 196 and 19 weights at order 180 |
@@ -11,6 +33,7 @@
 | [eswarathasan-levine-wolstenholme](https://github.com/nakanoh/eswarathasan-levine-wolstenholme) | Every Wolstenholme prime divides the numerators of at least seven harmonic numbers. The bound is sharp. |
 | [rado-covering-81-647](https://github.com/nakanoh/rado-covering-81-647) | A lower bound of 81/647 for Radó’s covering problem for axis-parallel squares |
 | [newton-brachistochrone-1697](https://github.com/nakanoh/newton-brachistochrone-1697) | Global minimality of the brachistochrone and Newton’s power sum identities (1697) |
+| *+ 29 other repositories* | *Additional audited, CI-green Formal Conjectures repositories ready for Palomar submission* |
 
 ### Open pull requests
 
@@ -19,7 +42,7 @@
 
 ### Palomar Registry
 
-I submitted eight formalizations to the Palomar Registry. All eight are queued for review and awaiting machine verification.
+I submitted ten formalizations to the Palomar Registry. Nine are queued for automated review and one (`brauer-kb-l4-dihedral-threshold`) is preparing verification results.
 
 | Repository | Topic |
 | --- | --- |
@@ -27,10 +50,18 @@ I submitted eight formalizations to the Palomar Registry. All eight are queued f
 | [wowii-183](https://github.com/nakanoh/wowii-183) | Written on the Wall II, Conjecture 183 |
 | [wowii-177](https://github.com/nakanoh/wowii-177) | Written on the Wall II, Conjecture 177 for trees and complete graphs |
 | [green-open-problems-lean](https://github.com/nakanoh/green-open-problems-lean) | Green’s Problem 50 for downsets |
+| [green-74-dim4-order](https://github.com/nakanoh/green-74-dim4-order) | Green’s Problem 74 (dimension 4 order) |
 | [kourovka-17-118-sharp-bound](https://github.com/nakanoh/kourovka-17-118-sharp-bound) | Kourovka 17.118 for finite p-groups of nilpotency class at most p |
 | [erdos-195-growth-bound](https://github.com/nakanoh/erdos-195-growth-bound) | Growth and counting bounds for Erdős Problem 195 |
 | [gtz-rank3-bound](https://github.com/nakanoh/gtz-rank3-bound) | Real GTZ bounds for ranks three through six |
 | [stinson1984-td46](https://github.com/nakanoh/stinson1984-td46) | Stinson’s 1984 proof that no pair of orthogonal Latin squares of order six exists |
+| [brauer-kb-l4-dihedral-threshold](https://github.com/nakanoh/brauer-kb-l4-dihedral-threshold) | Brauer’s k(B) problem, dihedral threshold (L4) |
+
+### OEIS (pure Lean 4, no Mathlib)
+
+- [oeis-lean4-proofs](https://github.com/nakanoh/oeis-lean4-proofs) — 100 proofs
+- [oeis-lean4-disproofs](https://github.com/nakanoh/oeis-lean4-disproofs) — 17 disproofs (13 substantive, 4 small-n/boundary)
+- [oeis-a351933-proof](https://github.com/nakanoh/oeis-a351933-proof) — Standalone proof for OEIS A351933
 
 ---
 
