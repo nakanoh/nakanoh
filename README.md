@@ -1,3 +1,12 @@
+## Open Source Bug Reports (Resolved Upstream)
+
+Confirmed bug reports verified with minimal reproducers and resolved upstream by project maintainers:
+
+| Project | Issue | Summary |
+| --- | --- | --- |
+| **SQLAlchemy** | [sqlalchemy/sqlalchemy#13910](https://github.com/sqlalchemy/sqlalchemy/issues/13910) | `URL.set(port=...)` left `port` as `str` instead of converting to `int` (`_assert_replace()` discarded `_assert_port()` return value) |
+| **Playwright** | [microsoft/playwright-python#3459](https://github.com/microsoft/playwright-python/issues/3459) | Consecutive quotes in regex locators were not escaped properly (core fix in [microsoft/playwright#45227](https://github.com/microsoft/playwright/pull/45227)) |
+
 ## Formalized Mathematics (Lean 4)
 
 - **Formal Conjectures / Mathlib (v4.36.0)**: **61** audited public repositories with passing CI (**10** submitted to Palomar, **51** ready for submission)
