@@ -6,6 +6,8 @@ Confirmed bug reports verified with minimal reproducers and resolved upstream by
 | --- | --- | --- |
 | **SQLAlchemy** | [sqlalchemy/sqlalchemy#13910](https://github.com/sqlalchemy/sqlalchemy/issues/13910) | `URL.set(port=...)` left `port` as `str` instead of converting to `int` (`_assert_replace()` discarded `_assert_port()` return value) |
 | **Playwright** | [microsoft/playwright-python#3459](https://github.com/microsoft/playwright-python/issues/3459) | Consecutive quotes in regex locators were not escaped properly (core fix in [microsoft/playwright#45227](https://github.com/microsoft/playwright/pull/45227)) |
+| **MLflow** | [mlflow/mlflow#29733](https://github.com/mlflow/mlflow/issues/29733) | `dbfs_hdfs_uri_to_fuse_path` rejected valid unnormalized absolute POSIX paths (e.g., trailing slashes or `/./`) because it checked `dbfs_uri == posixpath.abspath(dbfs_uri)` (fix in [mlflow/mlflow#29734](https://github.com/mlflow/mlflow/pull/29734)) |
+
 
 ## Formalized Mathematics (Lean 4)
 
