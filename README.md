@@ -11,8 +11,8 @@ Confirmed bug reports verified with minimal reproducers and resolved upstream by
 
 ## Formalized Mathematics (Lean 4)
 
-- **Formal Conjectures / Mathlib (v4.36.0)**: **71** audited public repositories with passing CI (**4** registered on Palomar)
-- **Open pull requests**: **5** (`formal-conjectures` × 3, `formal-papers`, `formal-papers-1600s`)
+- **Formal Conjectures / Mathlib (v4.36.0)**: **71** audited public repositories with passing CI (**7** registered on Palomar)
+- **Open pull requests**: **8** (`formal-conjectures` × 6, `formal-papers`, `formal-papers-1600s`)
 - **OEIS (pure Lean 4, no Mathlib)**: **100** proofs, **17** disproofs (13 substantive, 4 small-n/boundary), and **1** standalone proof (`oeis-a351933-proof`)
 
 ### Palomar Registry (Registered)
@@ -23,6 +23,9 @@ Confirmed bug reports verified with minimal reproducers and resolved upstream by
 | [wowii-183](https://github.com/nakanoh/wowii-183) | Written on the Wall II, Conjecture 183 | [PALOMAR-2027-01-01-000168](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000168&version=1) | — |
 | [green-open-problems-lean](https://github.com/nakanoh/green-open-problems-lean) (`green50`) | Green’s Problem 50 for downsets | [PALOMAR-2027-01-01-000169](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000169&version=1) | [formal-conjectures#13418](https://github.com/google-deepmind/formal-conjectures/pull/13418) |
 | [kourovka-17-118-sharp-bound](https://github.com/nakanoh/kourovka-17-118-sharp-bound) | Kourovka 17.118 for finite p-groups of nilpotency class at most p | [PALOMAR-2027-01-01-000170](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000170&version=1) | [formal-conjectures#13426](https://github.com/google-deepmind/formal-conjectures/pull/13426) |
+| [green-74-dim4-order](https://github.com/nakanoh/green-74-dim4-order) | Green’s Problem 74 (dimension-four order of growth) | [PALOMAR-2027-01-02-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000062&version=1) | [formal-conjectures#13462](https://github.com/google-deepmind/formal-conjectures/pull/13462) |
+| [gtz-rank3-bound](https://github.com/nakanoh/gtz-rank3-bound) | Goreinov–Tyrtyshnikov–Zamarashkin submatrix inverse-norm bounds (ranks 3–6) | [PALOMAR-2027-01-02-000063](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000063&version=1) | [formal-conjectures#13463](https://github.com/google-deepmind/formal-conjectures/pull/13463) |
+| [stinson1984-td46](https://github.com/nakanoh/stinson1984-td46) | Non-existence of TD(4, 6) and orthogonal Latin squares of order 6 (Stinson 1984) | [PALOMAR-2027-01-02-000064](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-02-000064&version=1) | [formal-conjectures#13461](https://github.com/google-deepmind/formal-conjectures/pull/13461) |
 
 ### Open pull requests (Formal Papers)
 
@@ -31,7 +34,7 @@ Confirmed bug reports verified with minimal reproducers and resolved upstream by
 
 ### Selected public repositories with passing CI
 
-Below are 27 selected audited, CI-green repositories (in addition to the 4 Palomar-registered repositories above and 40 other CI-green repositories).
+Below are 27 selected audited, CI-green repositories (in addition to the 7 Palomar-registered repositories above and 37 other CI-green repositories).
 
 | Repository | Formalized result |
 | --- | --- |
@@ -62,17 +65,14 @@ Below are 27 selected audited, CI-green repositories (in addition to the 4 Palom
 | [dedekind-m10-mod-2520](https://github.com/nakanoh/dedekind-m10-mod-2520) | Congruence results for the Dedekind number $M(10) \bmod 2520$ |
 | [finite-lattice-distributive-index](https://github.com/nakanoh/finite-lattice-distributive-index) | Distributive index bounds $2^h 3^{n-h}$ for finite lattices |
 | [leinster-group-odd-orders](https://github.com/nakanoh/leinster-group-odd-orders) | Odd-order constraints for Leinster groups (9-digit range) |
-| *+ 40 other repositories* | *Additional audited, CI-green Formal Conjectures repositories* |
+| *+ 37 other repositories* | *Additional audited, CI-green Formal Conjectures repositories* |
 
 ### OEIS (pure Lean 4, no Mathlib)
 
 - [oeis-lean4-proofs](https://github.com/nakanoh/oeis-lean4-proofs) — 100 proofs
 - [oeis-lean4-disproofs](https://github.com/nakanoh/oeis-lean4-disproofs) — 17 disproofs (13 substantive, 4 small-n/boundary)
 - [oeis-a351933-proof](https://github.com/nakanoh/oeis-a351933-proof) — Standalone proof for OEIS A351933
-
----
-
-### ✏️ Available as a Docs-Only Typo-Fix Collaborator  
+### ✏ Available as a Docs-Only Typo-Fix Collaborator  
 Even small typo fixes can take up valuable time for maintainers—I completely understand that.  
 If your project could use some help cleaning up documentation or comments, I'd be happy to support.
 
@@ -83,9 +83,6 @@ for example, as a **docs-only collaborator focused on typo corrections and minor
 Of course, I understand that collaborator access comes with a level of trust.  
 If there’s something specific you’d like me to take a look at, feel free to mention me on GitHub,  
 and I’ll gladly review it. Please feel free to reach out anytime!
-
----
-
 ### 👋 Working towards becoming an OSS contributor  
 I started by fixing typos and have been learning how to contribute step by step.
 
@@ -127,7 +124,7 @@ Also, I’ve noticed that **spelling errors often occur in words that contain th
 💡 Analyzing these patterns can help improve review and CI processes.  
 Next, I’m planning to take on flaky test fixes and contribute more actively.
 
-🛠️ Building tools for reviewers:
+🛠 Building tools for reviewers:
 https://github.com/nakanoh/github-merge-analytics
 I'm also developing OSS tools to help reviewers and maintainers. Currently working on github-merge-analytics — a CI tool that generates merge count visualizations just by specifying a URL. This helps track project activity and contribution patterns over time.
 <img width="1230" alt="daily_merge_count" src="https://github.com/user-attachments/assets/00f024e9-96fd-4a6f-bce7-04f602da16ca" />
